@@ -1,0 +1,7 @@
+discord.py
+python-dotenv
+instaloader
+requests
+beautifulsoup4
+aiohttp
+pytz
